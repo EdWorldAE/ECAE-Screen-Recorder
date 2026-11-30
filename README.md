@@ -7,12 +7,16 @@ QUANTUM CAPTURE — v1.1.0
 
 Capture. Record. Create.
 
-"Version" (https://img.shields.io/badge/version-1.1.0-blue)
-"Platform" (https://img.shields.io/badge/platform-Android-green)
-"Android" (https://img.shields.io/badge/Android-10%2B-green)
-"License" (https://img.shields.io/badge/license-Freeware-blue)
-"Price" (https://img.shields.io/badge/price-100%25%20Free-brightgreen)
-"Advertisements" (https://img.shields.io/badge/advertisements-None-brightgreen)
+<p align="center">
+  <img src="https://img.shields.io/badge/version-1.1.0-blue" alt="Version">
+  <img src="https://img.shields.io/badge/platform-Android-green" alt="Platform">
+  <img src="https://img.shields.io/badge/Android-10%2B-green" alt="Android">
+  <img src="https://img.shields.io/badge/license-Freeware-blue" alt="License">
+  <img src="https://img.shields.io/badge/price-100%25%20Free-brightgreen" alt="Price">
+  <img src="https://img.shields.io/badge/advertisements-None-brightgreen" alt="Advertisements">
+  <img src="https://img.shields.io/badge/privacy-Local%20Processing-blueviolet" alt="Privacy">
+  <img src="https://img.shields.io/badge/edition-Quantum%20Capture-blueviolet" alt="Edition">
+</p>
 
 Developed by Edmundo Alemany (EdWorldAE)
 Development Studio: ECAE Game Studios
